@@ -1,4 +1,5 @@
-[https://stella-cinis.forumactif.com/
+https://stella-cinis.forumactif.com/
+
 Les templates modifiés et les actions liées.
 
 **Note:** Certain templates affichent modifiés mais ne le sont pas, ils ne sont donc pas listés ici.
@@ -311,3 +312,4 @@ Contient Style
 Contient Script
 * [groupes.js](https://appletheocracy.github.io/stellaastra/js/profil/groupes.js)
 )
+
