@@ -3,12 +3,16 @@ Les templates modifiés et les actions liées.
 
 **Note:** Certain templates affichent modifiés mais ne le sont pas, ils ne sont donc pas listés ici.
 
+**--------------------------------**
+
 **GÉNÉRAL -**
 **CONFIRM\_BODY**
 
 **Affiche des demandes de confirmation**
 
 Template strict
+
+**--------------------------------**
 
 **GÉNÉRAL -**
 **INDEX\_BODY**
@@ -17,6 +21,8 @@ Template strict
 
 Contient Style
 * [qeel-style.css](https://appletheocracy.github.io/stellaastra/css/qeel/qeel-style.css)
+
+**--------------------------------**
 
 **GÉNÉRAL -**
 **INDEX\_BOX**
@@ -31,6 +37,8 @@ Contient Style
 * [update99.css](https://appletheocracy.github.io/stellaastra/css/overall/update99.css)
 * [district\_rp.css](https://appletheocracy.github.io/stellaastra/css/categories/district_rp.css)
 
+**--------------------------------**
+
 **GÉNÉRAL -**
 **MEMBERLIST\_BODY**
 
@@ -43,12 +51,16 @@ Contient Style
 Contient Script
 * [coloration-list.js](https://appletheocracy.github.io/stellaastra/js/listing/coloration-list.js)
 
+**--------------------------------**
+
 **GÉNÉRAL -**
 **OVERALL\_FOOTER\_END**
 
 **Bas de page**
 
 Template strict
+
+**--------------------------------**
 
 **GÉNÉRAL -**
 **OVERALL\_HEADER**
@@ -69,6 +81,8 @@ Contient Script
 CONTIENT AJAX
 Insertion jquery
 
+**--------------------------------**
+
 **GÉNÉRAL -**
 **TOPIC\_LIST\_BOX**
 
@@ -81,12 +95,16 @@ Contient Style
 Contient Script
 * [fiche\_validee.js](https://appletheocracy.github.io/stellaastra/js/fiche-perso/fiche_validee.js)
 
+**--------------------------------**
+
 **GÉNÉRAL -**
 **VIEWCOMMENTS\_BODY**
 
 **Affichage de la zone blog**
 
 **Incomplet**
+
+**--------------------------------**
 
 **GÉNÉRAL -**
 **VIEWTOPIC\_BODY**
@@ -110,3 +128,4 @@ Contient Style
 Contient Script
 * [hide-function.js](https://appletheocracy.github.io/stellaastra/js/sujets/hide-function.js)
 * [remover.js](https://appletheocracy.github.io/stellaastra/js/fiche-perso/remover.js)
+
