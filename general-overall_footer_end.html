@@ -1,0 +1,95 @@
+<!-- BEGIN html_validation -->
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<body>
+
+<div>
+	<div>
+        <ul>
+            <li>
+<!-- END html_validation -->
+            </li>
+        </ul>
+        <!-- BEGIN switch_footer_links -->
+		<ul class="footerbar-user">
+			<li><i class="ion-clock"></i>{CURRENT_TIME}</li>
+            <!-- BEGIN footer_link -->
+				<li class="rightside">
+					<a name="bottom" class="copyright" href="{switch_footer_links.footer_link.U_FOOTER_LINK_HREF}" rel="{switch_footer_links.footer_link.FOOTER_LINK_REL}" target="{switch_footer_links.footer_link.FOOTER_LINK_TARGET}" title="{switch_footer_links.footer_link.L_FOOTER_LINK_TITLE}">
+						{switch_footer_links.footer_link.L_FOOTER_LINK_TEXT}
+					</a>
+				</li>
+            <!-- END footer_link -->
+        </ul>
+        <!-- END switch_footer_links -->
+    </div>
+	<div class="copyright">
+		<div class="footer-wrapper">
+			<div class="copyright-body">
+				{ADMIN_LINK}
+            </div>
+        </div>
+    </div>
+</div>
+{PROTECT_FOOTER} 
+  
+<script type="text/javascript">
+//<![CDATA[
+	fa_endpage();
+	<!-- BEGIN switch_webpush_notifications -->
+	if('serviceWorker' in navigator && 'PushManager' in window && navigator.userAgent.includes('Mac') && Notification.permission === 'default' && window.matchMedia('(display-mode: standalone)').matches){
+		window.addEventListener('DOMContentLoaded', function() {
+			const subButton = document.createElement('span');
+			subButton.setAttribute('id', 'sub-to-pushs');
+			subButton.innerHTML = '<i class="ion-social-apple"></i>{switch_webpush_notifications.INSCRIPTION_PUSH_NOTIFICATIONS}';
+			const pageFooter = document.getElementById('page-footer');
+			pageFooter.getElementsByClassName('footer-home')[0].append(subButton);
+
+			subButton.addEventListener('click', async () => {
+
+				const result = await window.Notification.requestPermission();
+				if (result === 'granted') {
+					subscribeUser();
+				}
+			});
+		});
+	}
+	<!-- END switch_webpush_notifications -->
+//]]>
+</script>
+  <nav id="switcheroo" class="switcheroo" theme="discord" direction="vertical" position="top"></nav>
+
+  <script src="https://cdn.jsdelivr.net/gh/caezd/switcheroo@master/monomer.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/caezd/switcheroo@master/switcheroo.js"></script>
+  
+  <script>  
+    (function() {
+        new Switcheroo('#switcheroo', {
+            logo: '', /* accepte html, permet d'afficher un logo qui retourne à l'accueil du forum */
+            enableReorder: true, /* activer le drag&drop pour l'ordre des comptes (true/false) */
+            customButtons: [{}], /* Permet d'ajouter des boutons en plus (liens utiles) */
+            updateAvatar: true, /* activer le clic droit pour charger un nouvel avatar (true/false) */
+            confirm: true, /* demande une confirmation avant le changement de compte */
+            deleteIcon: 'Retirer', /* accepte html, icone pour supprimer un compte lié */
+            addIcon: '+', /* accepte html, icone qui ouvre le formulaire de connexion et d'association */
+        },
+        {
+            button: {
+                add: "Associer un personnage",
+            },
+            msg: {
+                error: "Une erreur est survenue lors du Switcheroo.",
+                confirm: "Confirmer le Switcheroo de personnage ?",
+            },
+            modal: {
+                password_label: "Mot de passe",
+                username_label: "Nom d'utilisateur",
+                login_button: "Connexion",
+            }
+        });
+    })();
+</script>
+<script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
