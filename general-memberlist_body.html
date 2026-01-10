@@ -1,0 +1,103 @@
+<!-- FORM RECHERCHE -->
+<div class="post-rest-wrapper">
+<div class="ttle-form">
+    <div class="listing-top-ttle">Listing de nos Membres</div>
+    <div class="list-form-wrapper"><form action="/memberlist" method="get">
+        <div class="ttle-in-form">{L_ORDER_OR_SELECT}</div>
+        <div class="form-styling">
+            <div class="form-answer">
+                <div class="form-min-ttle">Nom d'utilisateur</div>
+                    <input class="form-username" type="text" class="inputbox tiny" name="username" maxlength="25" size="20" value="{L_USER_SELECT_VALUE}" />
+            </div>
+            <div class="form-answer">
+                <div class="form-min-ttle">Trier Par</div>
+                <div class="form-ans-ctn">
+                    {S_MODE_SELECT}
+                </div>
+            </div>
+            <div class="form-answer">
+                <div class="form-min-ttle">Ordre</div>
+                <div class="form-ans-ctn">
+                    {S_ORDER_SELECT}
+                </div>
+            </div>
+            <div class="form-answer2">
+                <div class="form-min-ttle"></div>
+                <div class="form-btn-ctn">
+                    <input class="btn-chercher" type="submit" name="submit" value="Rechercher" />
+                </div>
+            </div>
+        </div>
+      </form></div>                        
+</div>
+<!-- FIN FORM RECHERCHE -->
+
+<div class="forumbg forumbg-table">
+  <div class="table1 flex-it" id="memberlist">
+    <!-- BEGIN memberrow -->
+    	<div class="liste-ctn-rpt-col">
+          <div class="liste-info-ctn">
+              <div class="liste-ava-cut">
+                  {memberrow.AVATAR_IMG}
+              </div>
+              <div class="list-ava-right">
+                  <div class="liste-u-name">
+                      <div class="list-name-fl">
+                        <a href="{memberrow.U_VIEWPROFILE}">{memberrow.USERNAME}</a>
+                      </div>                      
+                  </div>
+                  <div class="liste-u-data">
+                      <div class="flex-u-data">
+                          <div class="udata1">
+                              <div class="u-data-ttle">Inscription</div>
+                              <div class="u-info-bloc">{memberrow.JOINED}</div>
+                          </div>
+                          <div class="udata2">
+                              <div class="u-data-ttle">Dernière visite</div>
+                              <div class="u-info-bloc">{memberrow.LASTVISIT}</div>
+                          </div>
+                          <div class="udata3">
+                              <div class="u-info-bloc"><span>Messages - </span> {memberrow.POSTS}</div>
+                          </div>
+                          <div class="udata4">
+                              <div class="u-info-bloc">
+                                <div class="displayed-inac">COMPTE INACTIF</div><div class="displayed-act">COMPTE ACTIF</div>
+                              </div>
+                          </div>
+                          <div class="udata5">
+                              <div class="u-info-bloc">{memberrow.PM}</div>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+    <!-- END memberrow -->
+    <!-- BEGIN switch_no_user -->
+    <tr class="row1">
+            <td colspan="{switch_no_user.COLSPAN_NUMBER}">{switch_no_user.L_NO_USER}</td>
+    </tr>
+          <!-- END switch_no_user -->
+  </div>
+</div>
+
+<div class="pagination" style="float:none;">
+	<!-- BEGIN switch_pagination -->
+	{PAGINATION}<br /><br />
+	<!-- END switch_pagination -->
+  </div></div>
+<script src="https://appletheocracy.github.io/stellaastra/js/listing/coloration-list.js"></script>
+<link href="https://appletheocracy.github.io/stellaastra/css/listing/listing-style.css" rel="stylesheet" >
+<script>
+$(function () {
+  $('div.udata5 .u-info-bloc a:link').each(function () {
+    var $a = $(this);
+
+    if ($.trim($a.text()) === 'Envoyer un message privé') {
+      $a.text('MP');
+    }
+  });  
+});
+
+
+</script>
