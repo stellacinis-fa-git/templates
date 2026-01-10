@@ -1,0 +1,337 @@
+.fiche_prenom_nom{
+	gap:10px;
+}
+
+.footer-wrapper{
+	background-color:var(--cfondpale)!important;
+  	width:1200px!important;  	
+  	padding:5px 30px;
+}
+
+.mes-txt{margin-bottom:0px!important;}
+
+#wrapper.left-remover div#left{
+  	display:none!important;
+}
+
+#content-main.sujets-mod{
+	background-color:var(--cfondpale);
+  	width:1200px!important;
+  	position:relative;
+  	left:-193px;
+  	padding:0px 30px 10px 30px;
+  	transition:0s;
+}
+
+#page-footer{
+	background-color:transparent!important;
+  	position:relative;
+  	left:30px;
+  	margin-top:-54px!important;
+}
+.pagination_boutons_top{
+	background-color:var(--cfondpale)!important;
+  	width:100%;
+  	height:45px;
+  	margin:0px!important;
+}
+
+.sub-header-buttons{
+	margin:5px 0px;
+}
+
+.post-rest-wrapper.spacer-w{
+	padding:5px 30px 10px 30px;
+}
+
+.post-rest-wrapper{
+	background-color:var(--cfondpale);
+  	width:1200px!important;
+  	position:relative;
+  	left:-30px;
+  	margin-top:-14px;
+  	padding:0px 30px 10px 30px;
+}
+
+
+.postrow-wrapper{
+  	background: #E8E8E8;
+	background: linear-gradient(0deg, rgba(232, 232, 232, 1) 0%, rgba(255, 255, 255, 1) 95%)!important;
+  	width:1200px!important;
+  	position:relative;
+  	left:-30px;
+  	padding:30px;
+  	display:flex;
+  	flex-direction:column;
+  	gap:10px;
+}
+
+.post{margin:0px 0px 20px 0px!important;}
+
+.sub-header{left:0px!important;}
+
+/**----------- ROOT ------------------------**/
+:root {
+	--c00: #000;
+	--cff: #fff;
+
+
+	--c98: #989898;
+	--c69: #696969;
+	--c50: #505050;
+	--c3b: #3B3B3B;
+	--c14: #141414;
+
+	--cofwhite: #f6f6f6;
+	--cfondpale: #e8e8e8;
+	--cfond: #323232;
+
+	--rg18: rgba(18, 18, 18, .5);
+  	--rg255: rgba(255, 255, 255, .7);
+
+	--cacc: #00DEB9;
+
+
+	--cmem: #676767;
+	--cdeu: #3a72e2;
+	--cpnj: #91B6FF;
+	--chum: #6D9C72;
+	--cvam: #D31141;
+	--chyb: #C083CF;
+	--chim: #FFCD61;
+  	--inac: #D1D1D1;
+}
+
+*, *::before, *::after {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+
+html {
+	background: none;
+	scroll-behavior: smooth;
+}
+
+
+
+
+body{
+	background-image:url('https://2img.net/i.imgur.com/hr5Oxfq.jpeg');
+	background-repeat:no-repeat;
+	background-position: center top;
+	background-attachment: fixed!important;
+	background-color:var(--c3b);
+}
+
+
+/**----------- TRANSITION -----------------**/
+#wrap div, #wrap img, #wrap a, #wrap button, #wrap li, #wrap ink, .wrap div, .wrap a, .wrap button, .wrap li, .wrap img, .wrap ink, ion-icon, dl, dt, dd, code, strong, b, br, span{
+	transition: 0.5s;
+	animation-timing-function:ease-in-out;
+	text-decoration:none;
+}
+
+/**----------- STAATLICHES -----------------**/
+t1, t2, t3, t4, t5, cw, .cw-ctn-ttle,.coderp-parto, .coderp-username, .mainBGN .forum-sans-sujet, .udata4 .u-info-bloc, .suj-fiches, .mplink-insert, .profil-wrap, dl.codebox dt, input.button, input.button1, input.button2, #wrap input[type="submit"]:link, #wrap input[type="submit"]:visited, #wrap input[type="submit"]:active, #wrap input[type="submit"]:hover, #wrap .button:link, #wrap .button:visited, #wrap .button:active, #wrap .button:hover, #wrap .button1:link, #wrap .button1:visited, #wrap .button1:active, #wrap .button1:hover,  #wrap .button2:link, #wrap .button2:visited, #wrap .button2:active, #wrap .button2:hover, .pagination_boutons .pagination, .pagination_boutons .pagination span strong, .pagination_boutons .pagination span a:link, hide.show .hide_info, .cpres .accpreslink2 .presbtnacc, .etiquettes, a.btn_suj_formulaire, .sub-header-path a.nav, .sub-header-buttons, .page-title a, .a-title-page, .color-groups, .l_quand, .l-ttle, .l_s-create, .conteneur_nom_prenom h3{
+	font-family: "Staatliches", sans-serif!important;
+	font-weight: 400!important;
+	font-style: normal!important;
+}
+
+/**----------- DISPLAY NONE -----------------**/
+.message_deus .contact_avatar, .message_pnj .contact_avatar, .message_pnj .ceci-mp, .copyright-body br, .prof-inac, .fiche_wrapper br, .profil_inactif #field_id27, .profil_inactif #field_id1,
+.profil_inactif #field_id11, .profil_inactif #field_id31, .profil_inactif .profil-info-d, .profil_inactif .prof-list-info, .contact_avatar a img, .contact_avatar .infos-posteur,
+.contact_avatar .field___00e2ge, .contact_avatar .field_taille, .contact_avatar .field_corpulence, .contact_avatar .field_emploi, .contact_avatar .field_feat-__002d-origine,
+.contact_avatar .field_feat-__002d-nom-artiste, .contact_avatar .field_jou__00e9-par, .contact_avatar .field_rps, .profil_deus a.prof-staff2, .profil_pnj .mpperso-p, .post-head .group-insert,
+.message_deus .field___00e2ge, .message_deus .field_taille, .message_deus .field_corpulence, .message_deus .field_emploi, .message_deus .field_rps, .stat-idlast label,.codebox.hidecode::before,
+#info_open .block:first-of-type, #page-header, #headerbar-top, a#logout, .edited-message, .scSIT, .statistics, .topic-actions, a.mainmenu img, a.mainmenu[href="/faq"],
+a.mainmenu[href="/groups"], a.mainmenu[href="/search"], a.mainmenu[href="/login"], a.mainmenu[href="/register"],  a.mainmenu[href="/discover"], #c4 .topl .c-sub-for a.gensmall:first-of-type,
+#page-desc, .linklist.top, .module .h3, .pa_zone_profil_deconnecte, .pa_zone_profil_connecte{
+  	display:none;
+}
+
+/**----------- DISPLAY NONE!IMPORTANT -----------------**/
+.e12, .e13,.sujTree a[href="/c1-gestion-administration"].nav, .sujTree a[href="/c4-personnage-listings"].nav,.sub-header-buttons .search-box, .topic-actions.bottom span#sort-box,
+.topic-actions.bottom .pagination span.page-sep, .c-for_last-info a:last-of-type img, #c2 .c-sub-for, #c3 .c-sub-for, #c3 .district8-12, #c5 .district8-12, #f7 .district8-12,
+#f7 .c-for_desc, #f7 .c-sub-for, #c6 .catzone1-2.topl .c-sub-for, #c7 .catzone1-2 .c-sub-for, #c13 .district8-12, .f-pol_reponse br:first-of-type, .psychee_texte br:first-of-type,
+.fiche_f-desc br:first-of-type, .histoire_texte br:first-of-type, .mot_doux .bloc_rep_fiche br:first-of-type, .f-pol_reponse br:last-of-type, .psychee_texte br:last-of-type,
+.fiche_f-desc br:last-of-type, .histoire_texte br:last-of-type, .mot_doux .bloc_rep_fiche br:last-of-type, .coderp-1-contenu br:first-of-type, .coderp-1-contenu br:last-of-type,
+body.guest .profile-icons .btn-edit, #groupe_a_fav br, #milieux_sous_ex br, #thema_rec br, .suj-mplink a img, .message_deus .contact_avatar .gdeus, .message_pnj .contact_avatar .gpnj,
+.message_membre .contact_avatar .gmem, .message_vampire .contact_avatar .gvam, .message_humain .contact_avatar .ghum, .message_hybride .contact_avatar .ghyb,
+.message_chimere .contact_avatar .gchi, .conteneur_nom_prenom span.hidden-nom, #noms_liste br, #prenoms_liste br, #scmemconoms br, #qeel24h br, .sujTree a.nav[href="/c13-messagerie-rp"],
+#fa_toolbar, #fa_toolbar_hidden, #fa_search, form[action="/search"], .fiche_prenom_nom br{
+    	display:none!important;
+}
+
+/**----------- UNDISPLAYED  -----------------**/
+.undisplayed, #info_open, #cp-nope, li.p-tab3, li.p-tab5, .pperso20, .pperso21, .pperso22, .pperso23, .pperso24, .pperso25, .contact2, .contact3, .contact4, .contact5, .contact6, .pref11, .pref9, .pref3, .pref1, .ava4{
+	height:0px!important;
+  	width:0px!important;
+  	opacity:0!important;
+  	overflow:hidden!important;
+  	padding:0px!important;
+  	margin:0px!important;
+  	box-shadow: none!important; 
+}
+
+/**----------- DISPLAY BLOCK -----------------**/
+.topic-actions.bottom {
+	display:block;
+}
+
+.f-pol_reponse br, .psychee_texte br, .fiche_f-desc br, .histoire_texte br, .mot_doux .bloc_rep_fiche br, .pa_zone_profil_deconnecte.pa-show, .pa_zone_profil_connecte.pa-show{
+  	display:block!important;
+}
+
+
+/**----------- KEPT CSS -----------------**/
+dl.codebox dt{
+  letter-spacing:.5px;
+  color:var(--cdeu);
+}
+
+dl.codebox dt:hover{
+    color:var(--cvam);
+}
+
+#wrap{
+	padding:0px!important;
+	overflow:visible!important;
+	width:1200px;
+  
+}
+
+#modernbb{
+	margin-top:0px!important;
+}
+
+#left{
+	width:0px;
+	height:0px;  
+	overflow:hidden;
+}
+
+#content-main{
+	width:1140px!important;
+	position:relative;
+  	left:-163px;
+}
+
+#content-main.move_ass{
+  	left:30px!important;
+}
+
+#content-main.moving-ctn{
+    margin-left:30px!important;
+}
+
+a.btn-edit-fiche{
+	height:30px!important;
+	color:white;
+	border:none!important;
+	border-radius:0px!important;
+	box-shadow: none!important;
+}
+
+.avatar_sticky{
+        position: sticky;
+        position: -webkit-sticky;
+        top: 16; /* required */ 
+    	height:494px!important;
+}
+
+.overflow_hidden{
+	overflow:hidden;
+}
+
+.module {
+	text-align: left;
+	box-shadow: none;
+	padding: 2px !important;
+	margin: 0px!important;
+}
+
+.l_sujets_blocs.mainBGN{
+    display:flex!important;
+    flex-direction:row;
+    flex-wrap:wrap;
+    background-image: none!important;
+    background-color:transparent!important;
+    margin:0px 15px 0px 15px!important;
+}
+
+.mainBGN .forum-sans-sujet{
+    width:100%;
+    color:var(--cff)!important;	
+    text-align:center!important;
+    background-color:transparent;
+    font-size:60px!important;
+}
+.mainBGN .l_sujet-subtitre{
+    display: flex!important;
+    flex-direction: row!important;
+    padding: 10px 15px!important;
+    margin-bottom:15px!important;
+    height: 58.3px!important;
+    background-color: var(--cfond)!important;
+    background-image: url(https://2img.net/i.imgur.com/K04pvSF.png)!important;
+}
+.mainBGN h1.page-title{
+    color: #3e464c!important;
+    font-family: 'Roboto', sans-serif!important;
+    font-size: 3rem!important;
+    font-weight: 500!important;
+    margin: 0!important;
+    word-break: break-word!important;
+}
+.mainBGN .sub-header-path a{
+    color:var(--cff)!important;
+    font-size: 20px!important;
+}
+.mainBGN .sub-header-path{
+    color:var(--cff)!important;
+    align-self: center!important;
+    width: 925px!important;
+}
+
+.mainBGN{
+    background-color: var(--c14)!important;
+    border-radius: 4px !important;
+    background-image: url(https://2img.net/i.imgur.com/5LV0NBa.png)!important;
+    background-repeat: no-repeat!important;
+    width: 1140px!important;
+    height: auto!important;
+    display: flow-root!important;
+    margin: 0 auto!important;
+    margin-top:30px!important;
+}
+
+.panel.introduction{
+	overflow:visible!important;
+	box-shadow:none!important;
+	border-radius:0px!important;
+	width:1200px!important;
+	padding:0px!important;
+	margin-bottom:0px!important;
+	left:-30px!important;
+  	position:relative;
+  	top:-7px;
+}
+
+#banniere_forum{
+	background-color:var(--cff);
+  	height:655px!important;
+  	background-position:center top!important;
+}
+
+#banniere_forum a, #contenu_banniere{height:655px!important;}
+
+#sujTitle{top:-2px!important;background-image:none!important;}
+
+#wrap{
+	background-color:transparent!important;
+  	padding:0px 30px 30px 30px!important;
+  	
+}

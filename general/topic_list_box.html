@@ -1,0 +1,107 @@
+<!-- BEGIN topics_list_box -->
+<!-- BEGIN row -->
+<!-- BEGIN header_table -->
+	<!-- BEGIN multi_selection -->
+		<script type="text/javascript">
+
+		function check_uncheck_main_{topics_list_box.row.header_table.BOX_ID}()
+		{
+			alert('MAIN');
+
+			var all_checked = true;
+
+			for (i = 0; (i < document.{topics_list_box.FORMNAME}.elements.length) && all_checked; i++)
+			{
+				if (document.{topics_list_box.FORMNAME}.elements[i].name == '{topics_list_box.FIELDNAME}[]{topics_list_box.row.header_table.BOX_ID}')
+				{
+					all_checked = document.{topics_list_box.FORMNAME}.elements[i].checked;
+				}
+			}
+
+			document.{topics_list_box.FORMNAME}.all_mark_{topics_list_box.row.header_table.BOX_ID}.checked = all_checked;
+		}
+
+		function check_uncheck_all_{topics_list_box.row.header_table.BOX_ID}()
+		{
+			alert('ALL');
+
+			for (i = 0; i < document.{topics_list_box.FORMNAME}.length; i++)
+			{
+				if (document.{topics_list_box.FORMNAME}.elements[i].name == '{topics_list_box.FIELDNAME}[]{topics_list_box.row.header_table.BOX_ID}')
+				{
+					document.{topics_list_box.FORMNAME}.elements[i].checked = document.{topics_list_box.FORMNAME}.all_mark_{topics_list_box.row.header_table.BOX_ID}.checked;
+				}
+			}
+		}
+
+		</script>
+	<!-- END multi_selection -->
+<div class="l_sujets_blocs mainBGN">
+<!-- END header_table -->
+
+<!-- BEGIN header_row -->
+
+<!-- END header_row -->
+
+<!-- BEGIN topic -->
+
+	<!-- BEGIN table_sticky -->
+	<!-- END table_sticky -->
+	<div class="forum_row row">
+	<link href="https://appletheocracy.github.io/stellaastra/css/sujets/listing_sujets.css" rel="stylesheet" >
+	<script src="https://appletheocracy.github.io/stellaastra/js/fiche-perso/fiche_validee.js"></script>
+        <div class="l_s-ttle">                            
+            <div class="l-ttle">
+                <div class="icon" style="background-image:url('{topics_list_box.row.TOPIC_FOLDER_IMG}');"></div>
+                <a class="l_linka-href" href="{topics_list_box.row.U_VIEW_TOPIC}"><div class="l_link_ttle">
+                    {topics_list_box.row.TOPIC_TITLE}
+                </div></a>
+            </div>
+            <div class="l-desc">
+              <!-- BEGIN switch_description -->
+                      {topics_list_box.row.topic.switch_description.TOPIC_DESCRIPTION}
+              <!-- END switch_description -->
+            </div>
+	</div>
+        <div class="dterm" title="{topics_list_box.row.L_TOPIC_FOLDER_ALT}" {topics_list_box.row.ICON}>
+        </div>
+        <div class="l_s-create">
+            Sujet créé par&nbsp;<span class="topic-author">{topics_list_box.row.TOPIC_AUTHOR}</span>
+        </div>
+
+        <div class="l_s-post">
+            <div class="l_posteur">
+                <div class="l_lastmsg">Dernier message par &nbsp;
+                            {topics_list_box.row.LAST_POST_AUTHOR}&nbsp;{topics_list_box.row.LAST_POST_IMG}
+                </div>
+                <div class="l_time-views">
+                    <div class="l_quand">
+                        {topics_list_box.row.LAST_POST_TIME}   
+                    </div>
+                    <div class="l_stat">
+                        <span>{topics_list_box.row.VIEWS}&nbsp;<ion-icon name="eye-sharp"></ion-icon></span>
+                        <span>{topics_list_box.row.REPLIES}&nbsp;<ion-icon name="newspaper-sharp"></ion-icon></span>
+                    </div>
+                </div>
+            </div>
+            <div class="pagitop">
+                <!-- BEGIN nav_tree -->
+                    {topics_list_box.row.TOPIC_NAV_TREE_NEW}
+                <!-- END nav_tree -->
+            </div>
+            
+        </div>
+</div>
+<!-- END topic -->
+<!-- BEGIN no_topics -->
+<div class="forum-sans-sujet">Ce forum n'a pas encore de sujets</div>
+
+<!-- END no_topics -->
+
+<!-- BEGIN bottom -->
+</div>
+<!-- END bottom -->
+
+<!-- BEGIN spacer --><br /><!-- END spacer -->
+<!-- END row -->
+<!-- END topics_list_box -->
