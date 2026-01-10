@@ -5,7 +5,7 @@ Les templates modifiés et les actions liées.
 
 **confirm\_body - Affiche des demandes de confirmation**
 
-Template strict
+* Template strict
 
 
 
@@ -46,7 +46,7 @@ CONTIENT SCRIPT
 
 **overall\_footer\_end - Bas de page**
 
-Template strict
+* Template strict
 
 
 
@@ -107,3 +107,4 @@ CONTIENT STYLE
 CONTIENT SCRIPT
 * [hide-function.js](https://appletheocracy.github.io/stellaastra/js/sujets/hide-function.js)
 * [remover.js](https://appletheocracy.github.io/stellaastra/js/fiche-perso/remover.js)
+
