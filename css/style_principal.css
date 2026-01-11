@@ -1,6 +1,29 @@
 .fiche_prenom_nom{
 	gap:10px;
 }
+.rolelisting{
+	display:flex;
+  	flex-direction:row!important;
+  	flex-wrap:wrap;
+}
+.post .postbody a{
+	color:var(--cdeu);
+  	font-weight:bold;
+}
+
+.post .postbody a:hover{
+	letter-spacing:0.5px;
+}
+
+#lore-static-avatar, #lore-static-role-p, #lore-static-role-r, #lore-static-job, .rolelisting br{
+	display:flex;
+  	flex-direction:column;
+  	width:780px;
+  	padding:0px 30px;
+}
+#lore-static-avatar br, #lore-static-role-p br, #lore-static-role-r br, #lore-static-job br{
+	display:none;
+}
 
 .footer-wrapper{
 	background-color:var(--cfondpale)!important;
@@ -40,6 +63,13 @@
 	margin:5px 0px;
 }
 
+
+.rolelisting{
+	display:flex;
+  	flex-direction:column;
+  	flex-wrap:wrap;
+  	gap:10px;
+}
 .post-rest-wrapper.spacer-w{
 	padding:5px 30px 10px 30px;
 }
@@ -134,7 +164,11 @@ body{
 }
 
 /**----------- STAATLICHES -----------------**/
-t1, t2, t3, t4, t5, cw, .cw-ctn-ttle,.coderp-parto, .coderp-username, .mainBGN .forum-sans-sujet, .udata4 .u-info-bloc, .suj-fiches, .mplink-insert, .profil-wrap, dl.codebox dt, input.button, input.button1, input.button2, #wrap input[type="submit"]:link, #wrap input[type="submit"]:visited, #wrap input[type="submit"]:active, #wrap input[type="submit"]:hover, #wrap .button:link, #wrap .button:visited, #wrap .button:active, #wrap .button:hover, #wrap .button1:link, #wrap .button1:visited, #wrap .button1:active, #wrap .button1:hover,  #wrap .button2:link, #wrap .button2:visited, #wrap .button2:active, #wrap .button2:hover, .pagination_boutons .pagination, .pagination_boutons .pagination span strong, .pagination_boutons .pagination span a:link, hide.show .hide_info, .cpres .accpreslink2 .presbtnacc, .etiquettes, a.btn_suj_formulaire, .sub-header-path a.nav, .sub-header-buttons, .page-title a, .a-title-page, .color-groups, .l_quand, .l-ttle, .l_s-create, .conteneur_nom_prenom h3{
+t1, t2, t3, t4, t5, cw, .cw-ctn-ttle,.coderp-parto, .coderp-username, .mainBGN .forum-sans-sujet, .udata4 .u-info-bloc, .suj-fiches, .mplink-insert, .profil-wrap, dl.codebox dt, input.button, input.button1,
+input.button2, #wrap input[type="submit"]:link, #wrap input[type="submit"]:visited, #wrap input[type="submit"]:active, #wrap input[type="submit"]:hover, #wrap .button:link, #wrap .button:visited,
+#wrap .button:active, #wrap .button:hover, #wrap .button1:link, #wrap .button1:visited, #wrap .button1:active, #wrap .button1:hover,  #wrap .button2:link, #wrap .button2:visited, #wrap .button2:active,
+#wrap .button2:hover, .pagination_boutons .pagination, .pagination_boutons .pagination span strong, .pagination_boutons .pagination span a:link, hide.show .hide_info, .cpres .accpreslink2 .presbtnacc,
+.etiquettes, a.btn_suj_formulaire, .sub-header-path a.nav, .sub-header-buttons, .page-title a, .a-title-page, .color-groups, .l_quand, .l-ttle, .l_s-create, .conteneur_nom_prenom h3{
 	font-family: "Staatliches", sans-serif!important;
 	font-weight: 400!important;
 	font-style: normal!important;
@@ -177,7 +211,7 @@ body.guest .profile-icons .btn-edit, #groupe_a_fav br, #milieux_sous_ex br, #the
 }
 
 /**----------- DISPLAY BLOCK -----------------**/
-.topic-actions.bottom {
+.topic-actions.bottom{
 	display:block;
 }
 
